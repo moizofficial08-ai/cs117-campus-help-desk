@@ -19,13 +19,15 @@ def main():
         total += positive(f"File {index} size (MB): ")
     capacity = positive("Available storage (GB): ") * 1024
     speed = positive("Backup speed (Mbps): ")
-    seconds = total * 8 / speed
-    print(f"Total size: {total:.2f} MB")
-    print(f"Estimated time: {seconds:.2f} seconds")
-    if total <= capacity:
-        print("The backup fits.")
+    copies = positive("Number of backup copies: ", int)
+    required = total * copies
+    print(f"Source files: {total:.2f} MB")
+    print(f"Space for {copies} copies: {required:.2f} MB")
+    print(f"Estimated serial time: {required * 8 / speed:.2f} seconds")
+    if required <= capacity:
+        print("All copies fit.")
     else:
-        print("The backup does not fit.")
+        print("The requested copies do not fit.")
 
 
 if __name__ == "__main__":
