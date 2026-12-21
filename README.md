@@ -1,6 +1,6 @@
 # Campus Lab Repair Desk
 
-CS-117 Open-Ended Lab by Abdul Moiz. This project uses fictional records.
+CS-117 Open-Ended Lab by Abdul Moiz.
 
 ## Run locally
 

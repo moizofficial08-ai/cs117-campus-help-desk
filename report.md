@@ -64,7 +64,7 @@ The local drill checked a named viewer on a fictional CSV. Reading succeeded, ed
 
 The two D203 rows collided on the device ID. The row with Repair contained the missing fact, so I kept that record and discarded its blank duplicate. Next improvement. Check every incoming device ID against the primary key and log rejected duplicates.
 
-The feature was developed on its own branch and merged locally for testing. The main and feature branches are on the private GitHub repository. The pull request awaits a classmate’s review and merge. [Repository](https://github.com/moizofficial08-ai/cs117-campus-help-desk). [Git history screenshot](evidence/04-git.jpg) [Pull request](https://github.com/moizofficial08-ai/cs117-campus-help-desk/pull/1).
+The feature was developed on its own branch and merged locally for testing. The main and feature branches are on GitHub. The pull request awaits a classmate’s review and merge. [Repository](https://github.com/moizofficial08-ai/cs117-campus-help-desk). [Git history screenshot](evidence/04-git.jpg) [Pull request](https://github.com/moizofficial08-ai/cs117-campus-help-desk/pull/1).
 
 ## Optional network diagnosis
 
