@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Lab Repair Desk</title><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,"></head>
+<body><main class="repair">
+<header><p class="location">Lab A desk</p><h1>Campus Lab Repair Desk</h1><p>Report a broken lab device or check what to tell the repair desk.</p></header>
+<section aria-labelledby="report"><h2 id="report">Report a problem</h2><ol><li>Find the D-number on the device label.</li><li>Note the room and the exact error, including when it appeared.</li><li>Give those details to the Lab A desk attendant.</li></ol>
+<p class="note">Keep passwords and personal details out of the report.</p></section>
+<footer><button id="test">Check missing resource</button><span id="result" role="status"></span></footer>
+</main><script>
+const result = document.querySelector('#result');
+async function checkMissing() {
+  try {
+    const response = await fetch('repair-desk-map.png', {cache: 'no-store'});
+    result.textContent = `Test resource returned HTTP ${response.status}.`;
+  } catch {
+    result.textContent = 'Unable to connect to the lab server.';
+  }
+}
+document.querySelector('#test').addEventListener('click', checkMissing);
+if (new URLSearchParams(location.search).has('probe')) checkMissing();
+</script></body></html>

@@ -1,0 +1,15 @@
+:root { color: #12464c; background: #e7f2ee; font-family: Georgia, serif; }
+body { margin: 0; }
+main { max-width: 920px; margin: 28px auto; padding: 0 22px; }
+h1 { margin: 0 0 12px; font-size: clamp(28px, 4vw, 44px); line-height: 1.1; }
+h2 { margin-top: 0; font-size: 23px; }
+header, section { padding: 25px 28px; }
+header { background: #12464c; color: white; }
+section { background: white; }
+.location { font-size: 13px; text-transform: uppercase; letter-spacing: 0.09em; }
+li { padding: 4px 0; line-height: 1.4; }
+.note { font-size: 14px; }
+footer { margin-top: 15px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+button { padding: 8px 12px; background: #12464c; color: white; border: 0; border-radius: 4px; cursor: pointer; }
+button:focus-visible { outline: 2px solid #20736b; outline-offset: 3px; }
+header { border-radius: 12px 12px 0 0; } section { border-radius: 0 0 12px 12px; }
